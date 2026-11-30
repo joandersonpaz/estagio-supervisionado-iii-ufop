@@ -119,7 +119,7 @@ O executável fica na pasta `dist/`. Os executáveis prontos podem ser baixados 
 
 ## Como citar
 
-PAZ, Joanderson Rodrigues. **Estágio Supervisionado de Ensino III**: o equilíbrio como eixo. Ipatinga: UFOP, 2026. Repositório digital. Disponível em: https://github.com/joandersonrpaz/estagio-supervisionado-iii-ufop. Acesso em: dd mmm. 2026.
+PAZ, Joanderson Rodrigues. **Estágio Supervisionado de Ensino III**: o equilíbrio como eixo. Ipatinga: UFOP, 2026. Repositório digital. Disponível em: https://github.com/joandersonpaz/estagio-supervisionado-iii-ufop. Acesso em: dd mmm. 2026.
 
 ---
 
